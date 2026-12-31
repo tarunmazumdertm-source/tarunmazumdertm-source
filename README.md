@@ -27,6 +27,21 @@ These repositories demonstrate my current technical learning and solution-buildi
 
 *Demo availability depends on each app’s hosting settings. Academic prototypes are for learning and decision support, not live insurance or procurement decisions.*
 
+## Applied AI business case portfolio
+
+Eight independently runnable, AI-assisted portfolio prototypes. Each addresses a business problem, includes evaluation and testing, and uses synthetic data. They are separate from academic team projects and prior commercial experience. Local LLM integration is supported but has not been live-tested.
+
+| Project | Focus |
+| :--- | :--- |
+| **[Agentic IT Incident Triage](https://github.com/tarunmazumdertm-source/agentic-it-incident-triage)** | Agentic AI · simulated tools · human approval |
+| **[Enterprise Knowledge RAG](https://github.com/tarunmazumdertm-source/enterprise-knowledge-rag)** | RAG · cited retrieval · optional local LLM |
+| **[LLM Contract Intelligence](https://github.com/tarunmazumdertm-source/llm-contract-intelligence)** | LLM extraction · evidence validation |
+| **[Industrial Predictive Maintenance](https://github.com/tarunmazumdertm-source/industrial-predictive-maintenance)** | Random Forest · asset-level validation |
+| **[Retail Demand Forecasting](https://github.com/tarunmazumdertm-source/retail-demand-forecasting)** | Gradient boosting · chronological backtesting |
+| **[Invoice Anomaly Detection](https://github.com/tarunmazumdertm-source/invoice-anomaly-detection)** | Isolation Forest · review queue |
+| **[Customer Churn Prediction](https://github.com/tarunmazumdertm-source/customer-churn-prediction)** | Logistic Regression · retention decision support |
+| **[Multilingual Service Desk AI](https://github.com/tarunmazumdertm-source/multilingual-service-desk-ai)** | NLP · English and German routing |
+
 ## Business transformation & impact
 
 | Organisation / project | Outcome or contribution |
